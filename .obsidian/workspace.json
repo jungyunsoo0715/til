@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "etc/무제.md",
+                "file": "etc/멘토링-이찬영.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "무제"
+              "title": "멘토링-이찬영"
             }
           }
         ]
@@ -192,7 +192,7 @@
   "active": "2b592d7c726e2fa5",
   "lastOpenFiles": [
     "java/hello.md",
-    "etc/무제.md",
+    "etc/멘토링-이찬영.md",
     "etc",
     "작업 가이드 - 메모 · 이슈 · 정리 · 명세.md",
     "README.md",
