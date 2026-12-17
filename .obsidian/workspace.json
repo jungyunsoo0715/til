@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "5d5495faf8719e50",
@@ -189,7 +190,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ca3a722fc6d1e704",
+  "active": "ec3c251486547586",
   "lastOpenFiles": [
     "java/hello.md",
     "작업 가이드 - 메모 · 이슈 · 정리 · 명세.md",
