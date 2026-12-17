@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "작업 가이드 - 기록, 이슈, 정리.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "작업 가이드 - 기록, 이슈, 정리"
+              "title": "README"
             }
           }
         ]
@@ -109,7 +109,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "백링크"
             }
           },
           {
@@ -189,10 +189,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c1d3309f6aaae4e1",
+  "active": "ca3a722fc6d1e704",
   "lastOpenFiles": [
-    "java/hello.md",
     "작업 가이드 - 기록, 이슈, 정리.md",
+    "java/hello.md",
     "README.md",
     "spring",
     "java"
