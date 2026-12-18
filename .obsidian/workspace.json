@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "a9d40cbc55f1c96d",
+        "id": "11c95bc40d7d9174",
         "type": "tabs",
         "children": [
           {
-            "id": "2b592d7c726e2fa5",
+            "id": "05e9b8afdb96afb1",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "작업 가이드 - 메모 · 이슈 · 정리 · 명세.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "작업 가이드 - 메모 · 이슈 · 정리 · 명세"
+              "title": "새 탭"
             }
           }
         ]
@@ -189,7 +185,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2b592d7c726e2fa5",
+  "active": "ca3a722fc6d1e704",
   "lastOpenFiles": [
     "README.md",
     "etc/멘토링-이찬영.md",
