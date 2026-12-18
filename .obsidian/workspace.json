@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "temp/Servlet.md",
+                "file": "temp/Servlet Container.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Servlet"
+              "title": "Servlet Container"
             }
           }
         ]
@@ -169,8 +169,19 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "67f252f79bc0b1dc",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "review-queue-list-view"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -186,13 +197,14 @@
       "templates:템플릿 삽입": false,
       "command-palette:명령어 팔레트 열기": false,
       "bases:새 베이스 생성하기": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "obsidian-spaced-repetition:플래시카드 리뷰": false
     }
   },
   "active": "05e9b8afdb96afb1",
   "lastOpenFiles": [
-    "temp/Servlet Container.md",
     "temp/Servlet.md",
+    "temp/Servlet Container.md",
     "작업 가이드 - 메모 · 이슈 · 정리 · 명세.md",
     "temp",
     "README.md",
