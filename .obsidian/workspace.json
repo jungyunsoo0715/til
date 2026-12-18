@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "etc/멘토링-이찬영.md",
+                "file": "작업 가이드 - 메모 · 이슈 · 정리 · 명세.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "멘토링-이찬영"
+              "title": "작업 가이드 - 메모 · 이슈 · 정리 · 명세"
             }
           }
         ]
@@ -191,11 +191,11 @@
   },
   "active": "2b592d7c726e2fa5",
   "lastOpenFiles": [
-    "java/hello.md",
+    "README.md",
     "etc/멘토링-이찬영.md",
+    "java/hello.md",
     "etc",
     "작업 가이드 - 메모 · 이슈 · 정리 · 명세.md",
-    "README.md",
     "spring",
     "java"
   ]
