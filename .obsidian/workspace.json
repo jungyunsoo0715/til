@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "temp/Servlet Container.md",
+                "file": "etc/멘토링-이찬영.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Servlet Container"
+              "title": "멘토링-이찬영"
             }
           }
         ]
@@ -201,10 +201,10 @@
       "obsidian-spaced-repetition:플래시카드 리뷰": false
     }
   },
-  "active": "ca3a722fc6d1e704",
+  "active": "05e9b8afdb96afb1",
   "lastOpenFiles": [
-    "sprint-mission-07",
     "temp/Servlet Container.md",
+    "sprint-mission-07",
     "temp/Servlet.md",
     "작업 가이드 - 메모 · 이슈 · 정리 · 명세.md",
     "temp",
