@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "0f1830ac9f1bc474",
+        "id": "9ec227c617a04ec4",
         "type": "tabs",
         "children": [
           {
-            "id": "5aaed4e9a726a841",
+            "id": "563251c574d7b5e5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "sillicon-valley-agentic-coding/Part 0. 실리콘밸리 엔지니어의 하루/Ch 2. AI-Native 엔지니어로 일하기 — 실무 요약/무제.md",
+                "file": "sillicon-valley-agentic-coding/Part 0. 실리콘밸리 엔지니어의 하루/Ch 2. AI-Native 엔지니어로 일하기 — 실무 요약/02-04. Team plugin 사용하기.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "무제"
+              "title": "02-04. Team plugin 사용하기"
             }
           }
         ]
@@ -201,11 +201,12 @@
       "obsidian-spaced-repetition:플래시카드 리뷰": false
     }
   },
-  "active": "5aaed4e9a726a841",
+  "active": "563251c574d7b5e5",
   "lastOpenFiles": [
-    "sillicon-valley-agentic-coding/Part 0. 실리콘밸리 엔지니어의 하루/Ch 2. AI-Native 엔지니어로 일하기 — 실무 요약/02-02. AI 브리핑 -> Project 별 Status Update 및 해야할일 체크 -> AI에게 위임 - 실제 하루 재현.md",
-    "sillicon-valley-agentic-coding/Part 0. 실리콘밸리 엔지니어의 하루/Ch 2. AI-Native 엔지니어로 일하기 — 실무 요약/무제.md",
+    "sillicon-valley-agentic-coding/Part 0. 실리콘밸리 엔지니어의 하루/Ch 2. AI-Native 엔지니어로 일하기 — 실무 요약/02-04. Team plugin 사용하기.md",
+    "sillicon-valley-agentic-coding/Part 0. 실리콘밸리 엔지니어의 하루/Ch 2. AI-Native 엔지니어로 일하기 — 실무 요약/02-03. 생산성을 극대화하는 습관과 패턴 — 컨텍스트 메모리 관리.md",
     "sillicon-valley-agentic-coding/Part 0. 실리콘밸리 엔지니어의 하루/Ch 2. AI-Native 엔지니어로 일하기 — 실무 요약/02-01. 일일 워크플로우 — 아침에 Claude Code를 켜고 퇴근할 때까지.md",
+    "sillicon-valley-agentic-coding/Part 0. 실리콘밸리 엔지니어의 하루/Ch 2. AI-Native 엔지니어로 일하기 — 실무 요약/02-02. AI 브리핑 -> Project 별 Status Update 및 해야할일 체크 -> AI에게 위임 - 실제 하루 재현.md",
     "sillicon-valley-agentic-coding/Part 0. 실리콘밸리 엔지니어의 하루/Ch 2. AI-Native 엔지니어로 일하기 — 실무 요약/attachments",
     "sillicon-valley-agentic-coding/Part 0. 실리콘밸리 엔지니어의 하루/Ch 2. AI-Native 엔지니어로 일하기 — 실무 요약/attachments/스크린샷 2026-12-21 오후 7.17.09.png",
     "sillicon-valley-agentic-coding/Part 0. 실리콘밸리 엔지니어의 하루/Ch 1. 강사 소개 & 강의 개요/01-04. 강의에서 사용될 툴 총정리 — Claude Code, Antigravity 소개.md",
