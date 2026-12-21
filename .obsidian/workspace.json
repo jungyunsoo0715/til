@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "5d5495faf8719e50",
@@ -203,8 +204,10 @@
   },
   "active": "0ee9079eca871a26",
   "lastOpenFiles": [
-    "sillicon-valley-agentic-coding/Part 0. 실리콘밸리 엔지니어의 하루/Ch 1. 강사 소개 & 강의 개요/01-04. 강의에서 사용될 툴 총정리 — Claude Code, Antigravity 소개.md",
     "sillicon-valley-agentic-coding/Part 0. 실리콘밸리 엔지니어의 하루/Ch 2. AI-Native 엔지니어로 일하기 — 실무 요약/02-01. 일일 워크플로우 — 아침에 Claude Code를 켜고 퇴근할 때까지.md",
+    "sillicon-valley-agentic-coding/Part 0. 실리콘밸리 엔지니어의 하루/Ch 2. AI-Native 엔지니어로 일하기 — 실무 요약/attachments",
+    "sillicon-valley-agentic-coding/Part 0. 실리콘밸리 엔지니어의 하루/Ch 2. AI-Native 엔지니어로 일하기 — 실무 요약/attachments/스크린샷 2026-12-21 오후 7.17.09.png",
+    "sillicon-valley-agentic-coding/Part 0. 실리콘밸리 엔지니어의 하루/Ch 1. 강사 소개 & 강의 개요/01-04. 강의에서 사용될 툴 총정리 — Claude Code, Antigravity 소개.md",
     "sillicon-valley-agentic-coding/Part 0. 실리콘밸리 엔지니어의 하루/Ch 2. AI-Native 엔지니어로 일하기 — 실무 요약",
     "sillicon-valley-agentic-coding/Part 0. 실리콘밸리 엔지니어의 하루/Ch 1. 강사 소개 & 강의 개요/01-03. 왜 Claude Code 인가? — 도구 선택의 기준.md",
     "무제 1.md",
