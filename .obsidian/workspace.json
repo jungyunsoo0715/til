@@ -11,10 +11,14 @@
             "id": "eb53e87a658d6bc8",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Part 2.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "새 탭"
+              "title": "Part 2"
             }
           }
         ]
@@ -197,8 +201,9 @@
       "obsidian-spaced-repetition:플래시카드 리뷰": false
     }
   },
-  "active": "ca3a722fc6d1e704",
+  "active": "eb53e87a658d6bc8",
   "lastOpenFiles": [
+    "Part 2.md",
     "TDD",
     "지금 존재하는 클로드 코드 잘쓰는법, 하네스 엔지니어링 같은건 이제 또 쓸모없어지는 지식이 될까??.md",
     "sillicon-valley-agentic-coding/Part 0. 실리콘밸리 엔지니어의 하루/Ch 2. AI-Native 엔지니어로 일하기 — 실무 요약/02-04. Team plugin 사용하기.md",
@@ -227,7 +232,6 @@
     "temp",
     "java/hello.md",
     "etc",
-    "spring",
-    "java"
+    "spring"
   ]
 }
