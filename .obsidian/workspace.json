@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "sillicon-valley-agentic-coding/Part 2. 4개 프로젝트로 증명하기/Project 1. Agentic 워크플로우 Full-Stack SaaS 만들기/01_02. Git & GitHub — agent 시대의 안전망(커밋·브랜치·PR) 훑고 넘어가기.md",
+                "file": "sillicon-valley-agentic-coding/Part 2. 4개 프로젝트로 증명하기/Project 1. Agentic 워크플로우 Full-Stack SaaS 만들기/01_03. Codex 소개 —  구현 엔진 셋업 & 단축키, Claude와 역할 분담.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01_02. Git & GitHub — agent 시대의 안전망(커밋·브랜치·PR) 훑고 넘어가기"
+              "title": "01_03. Codex 소개 —  구현 엔진 셋업 & 단축키, Claude와 역할 분담"
             }
           }
         ]
@@ -203,8 +203,9 @@
   },
   "active": "9bf51a04ed79df0f",
   "lastOpenFiles": [
-    "sillicon-valley-agentic-coding/Part 2. 4개 프로젝트로 증명하기/Project 1. Agentic 워크플로우 Full-Stack SaaS 만들기/01_01. 프로젝트 소개 & MVP 정의.md",
     "sillicon-valley-agentic-coding/Part 2. 4개 프로젝트로 증명하기/Project 1. Agentic 워크플로우 Full-Stack SaaS 만들기/01_02. Git & GitHub — agent 시대의 안전망(커밋·브랜치·PR) 훑고 넘어가기.md",
+    "sillicon-valley-agentic-coding/Part 2. 4개 프로젝트로 증명하기/Project 1. Agentic 워크플로우 Full-Stack SaaS 만들기/01_01. 프로젝트 소개 & MVP 정의.md",
+    "sillicon-valley-agentic-coding/Part 2. 4개 프로젝트로 증명하기/Project 1. Agentic 워크플로우 Full-Stack SaaS 만들기/01_03. Codex 소개 —  구현 엔진 셋업 & 단축키, Claude와 역할 분담.md",
     "무제.md",
     "sillicon-valley-agentic-coding/Part 2. 4개 프로젝트로 증명하기/Project 1. Agentic 워크플로우 Full-Stack SaaS 만들기",
     "sillicon-valley-agentic-coding/Part 2. 4개 프로젝트로 증명하기",
