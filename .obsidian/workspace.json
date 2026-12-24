@@ -4,21 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "96e8ad96b878c4c5",
+        "id": "00d449f3094cf58a",
         "type": "tabs",
         "children": [
           {
-            "id": "9bf51a04ed79df0f",
+            "id": "7ff44f4963988b97",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "sillicon-valley-agentic-coding/Part 2. 4개 프로젝트로 증명하기/Project 1. Agentic 워크플로우 Full-Stack SaaS 만들기/01_03. Codex 소개 —  구현 엔진 셋업 & 단축키, Claude와 역할 분담.md",
+                "file": "sprint-mission-07/슬라이스 테스트.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "01_03. Codex 소개 —  구현 엔진 셋업 & 단축키, Claude와 역할 분담"
+              "title": "슬라이스 테스트"
             }
           }
         ]
@@ -201,11 +204,12 @@
       "obsidian-spaced-repetition:플래시카드 리뷰": false
     }
   },
-  "active": "9bf51a04ed79df0f",
+  "active": "7ff44f4963988b97",
   "lastOpenFiles": [
+    "sprint-mission-07/슬라이스 테스트.md",
+    "sillicon-valley-agentic-coding/Part 2. 4개 프로젝트로 증명하기/Project 1. Agentic 워크플로우 Full-Stack SaaS 만들기/01_03. Codex 소개 —  구현 엔진 셋업 & 단축키, Claude와 역할 분담.md",
     "sillicon-valley-agentic-coding/Part 2. 4개 프로젝트로 증명하기/Project 1. Agentic 워크플로우 Full-Stack SaaS 만들기/01_02. Git & GitHub — agent 시대의 안전망(커밋·브랜치·PR) 훑고 넘어가기.md",
     "sillicon-valley-agentic-coding/Part 2. 4개 프로젝트로 증명하기/Project 1. Agentic 워크플로우 Full-Stack SaaS 만들기/01_01. 프로젝트 소개 & MVP 정의.md",
-    "sillicon-valley-agentic-coding/Part 2. 4개 프로젝트로 증명하기/Project 1. Agentic 워크플로우 Full-Stack SaaS 만들기/01_03. Codex 소개 —  구현 엔진 셋업 & 단축키, Claude와 역할 분담.md",
     "무제.md",
     "sillicon-valley-agentic-coding/Part 2. 4개 프로젝트로 증명하기/Project 1. Agentic 워크플로우 Full-Stack SaaS 만들기",
     "sillicon-valley-agentic-coding/Part 2. 4개 프로젝트로 증명하기",
